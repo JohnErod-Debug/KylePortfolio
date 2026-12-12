@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Kyle Cabusas | Graphic Designer Portfolio</title>
+<meta name="description" content="Portfolio of Kyle Cabusas, graphic designer creating streetwear graphics, posters, branding, product campaigns and film posters."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,700&family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16130f; --paper:#f4eee1; --paper2:#ede3cb; --red:#e42313; --yellow:#f5b301; --mustard:#e9a90b;
+  --pink:#e91e63; --purple:#5b21b6; --line:#16130f;
+  --serif:"Bodoni Moda", Didot, "Playfair Display", Georgia, serif;
+  --sans:"Archivo", Inter, system-ui, -apple-system, Arial, sans-serif;
+  --hand:"Caveat", cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+::selection{background:var(--yellow);color:#000}
+
+/* NAV */
+.topbar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:14px clamp(18px,4vw,44px)}
+.logo{font-family:var(--serif);font-weight:900;font-size:28px;letter-spacing:.02em;line-height:1;text-decoration:none}
+.logo span{color:var(--red)}
+.logo small{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.18em;margin-top:4px}
+.nav{display:flex;gap:clamp(14px,3vw,34px);align-items:center;font-weight:700;font-size:14px}
+.nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.nav a:hover{border-color:var(--red)}
+.nav .cta{background:var(--ink);color:var(--paper);padding:10px 18px;border:2px solid var(--ink);border-radius:999px}
+.nav .cta:hover{background:var(--red);border-color:var(--red)}
+@media(max-width:640px){.nav a:not(.cta){display:none}}
+
+/* HERO — the one memorable element: I CREATE + rotating discipline */
+.hero{padding:clamp(36px,6vw,80px) clamp(18px,4vw,44px) 0;border-bottom:2px solid var(--ink);position:relative;background:
+  radial-gradient(circle at 88% 12%, rgba(245,179,1,.35), transparent 28%),
+  radial-gradient(circle at 6% 92%, rgba(228,35,19,.16), transparent 26%), var(--paper)}
+.kicker{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.kicker .dot{width:9px;height:9px;background:var(--red);border-radius:50%;display:inline-block}
+.kicker .pill{border:1.5px solid var(--ink);border-radius:999px;padding:6px 12px;letter-spacing:.08em}
+.hero h1{font-family:var(--serif);font-weight:900;line-height:.86;margin:22px 0 0;text-transform:uppercase}
+.hero h1 .line1{display:block;font-size:clamp(58px,13vw,190px);letter-spacing:-.02em}
+.hero h1 .line2{display:block;font-size:clamp(58px,13vw,190px);letter-spacing:-.02em}
+.hero h1 .word{color:var(--red);font-style:italic;text-transform:none;letter-spacing:0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);padding:clamp(26px,4vw,52px) 0 clamp(34px,5vw,64px);align-items:start}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.lead{font-size:clamp(19px,2.3vw,26px);line-height:1.45;font-weight:500;max-width:62ch;margin:0}
+.lead strong{background:var(--yellow);padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;padding:14px 22px;border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:4px 4px 0 var(--ink);transition:transform .15s, box-shadow .15s, background .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink);background:var(--red)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--yellow);color:#000}
+.btn:focus-visible, a:focus-visible, button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.name-card{border:2px solid var(--ink);background:#fff;box-shadow:8px 8px 0 var(--ink);padding:22px 22px 18px;transform:rotate(-1.2deg)}
+.name-card h2{font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:.95;margin:0 0 8px}
+.name-card h2 em{color:var(--red)}
+.name-card p{margin:0;line-height:1.55;font-size:15px;color:#3d382f}
+.name-rows{margin-top:16px;border-top:1.5px dashed var(--ink);padding-top:14px;display:grid;gap:8px;font-size:13.5px;font-weight:600}
+.name-rows div{display:flex;justify-content:space-between;gap:16px}
+.name-rows span:last-child{font-family:var(--hand);font-size:19px;color:var(--red);line-height:1}
+
+/* MARQUEE */
+.marquee{border-bottom:2px solid var(--ink);background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;padding:13px 0}
+.marquee-track{display:inline-block;animation:scroll 26s linear infinite;font-family:var(--serif);font-weight:700;font-size:20px;letter-spacing:.04em}
+.marquee-track span{margin:0 18px}.marquee-track .star{color:var(--yellow)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:clamp(52px,7vw,96px) clamp(18px,4vw,44px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:30px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(38px,6vw,76px);line-height:.92;margin:0;text-transform:uppercase}
+.sec-head h2 em{color:var(--red);text-transform:none}
+.sec-head p{max-width:46ch;line-height:1.6;margin:0;color:#3d382f;font-size:16px}
+.rule{height:2px;background:var(--ink);margin:0 clamp(18px,4vw,44px)}
+
+/* FILTERS */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.filters button{font-family:var(--sans);font-weight:800;font-size:14px;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;cursor:pointer}
+.filters button:hover{background:var(--paper2)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+
+/* WORK GRID — asymmetric editorial, inspired by his own posters */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(18px,2.6vw,34px);align-items:start}
+.card{border:2px solid var(--ink);background:#fff;box-shadow:7px 7px 0 var(--ink);overflow:hidden;text-align:left;font-family:var(--sans);cursor:pointer;padding:0;width:100%}
+.card:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--ink)}
+.card{transition:transform .18s, box-shadow .18s}
+.card:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.c1{grid-column:span 7}.c2{grid-column:span 5;margin-top:64px}.c3{grid-column:span 5}.c4{grid-column:span 7;margin-top:40px}
+.c5{grid-column:span 12}.c6{grid-column:span 6}.c7{grid-column:span 6;margin-top:56px}.c8{grid-column:span 12}
+@media(max-width:860px){.c1,.c2,.c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 12;margin-top:0}}
+.frame{position:relative;overflow:hidden;background:#ddd;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.frame.tall{aspect-ratio:4/5}.frame.wide{aspect-ratio:16/9}.frame.poster{aspect-ratio:3/4}
+.frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.frame .fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:28px;text-align:center}
+.frame .fallback b{font-family:var(--serif);font-size:clamp(26px,4vw,48px);line-height:.95;text-transform:uppercase}
+.frame .fallback span{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.tag{position:absolute;top:14px;left:14px;z-index:2;background:var(--paper);border:2px solid var(--ink);padding:6px 12px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+.tag.red{background:var(--red);color:#fff}.tag.yellow{background:var(--yellow)}
+.zoom{position:absolute;right:14px;bottom:14px;z-index:2;background:var(--ink);color:var(--paper);border-radius:999px;padding:8px 14px;font-size:12px;font-weight:800}
+.f-sinulog{background:linear-gradient(135deg,#111,#222)}.f-sinulog .fallback{color:#f7e600}
+.f-dark{background:linear-gradient(160deg,#1a1a1a,#000)}.f-dark .fallback{color:#fff}
+.f-bw{background:linear-gradient(160deg,#222,#000)}.f-bw .fallback{color:#fff}
+.f-perfume{background:linear-gradient(160deg,#f6c6d3,#e75480)}.f-perfume .fallback{color:#fff}
+.f-film{background:linear-gradient(160deg,#2b2118,#000)}.f-film .fallback{color:#ff2113}
+.f-cap{background:linear-gradient(160deg,#3b1470,#0a0614)}.f-cap .fallback{color:#fff}
+.f-mustard{background:linear-gradient(160deg,#f3b80a,#c78a06)}.f-mustard .fallback{color:#1d1500}
+.f-collage{background:linear-gradient(135deg,#e42313 0 45%,#efe3bd 45% 100%)}.f-collage .fallback{color:#fff;text-shadow:2px 2px 0 #000}
+.body{padding:20px 22px 22px;border-top:2px solid var(--ink)}
+.body h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.02;margin:0 0 10px}
+.body p{margin:0;line-height:1.65;font-size:15.5px;color:#353026}
+.body p strong{color:var(--ink)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.meta span{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:999px;padding:5px 11px;background:var(--paper)}
+
+/* ABOUT / SERVICES */
+.about{background:var(--ink);color:var(--paper)}
+.about h2{color:var(--paper)}.about h2 em{color:var(--yellow)}
+.about .sec-head p{color:#cfc7b4}
+.about-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.about-cols{grid-template-columns:1fr}}
+.about-cols p{font-size:17px;line-height:1.7;color:#e7dfcc;margin:0 0 16px}
+.about-cols p strong{color:#fff}
+.services{display:grid;gap:0;border-top:1.5px solid #4a4438}
+.service{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 4px;border-bottom:1.5px solid #4a4438;align-items:start}
+.service .n{font-family:var(--serif);font-style:italic;color:var(--yellow);font-size:24px;line-height:1}
+.service h3{margin:0 0 6px;font-size:18px;color:#fff}
+.service p{margin:0;font-size:14.5px;line-height:1.6;color:#cbbfa5}
+
+/* PROCESS STRIP */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.process{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.process{grid-template-columns:1fr}}
+.step{border:2px solid var(--ink);background:#fff;padding:22px;box-shadow:5px 5px 0 var(--ink)}
+.step:nth-child(2){background:var(--yellow)}.step:nth-child(3){background:#f3c6d3}.step:nth-child(4){background:var(--paper2)}
+.step .n{font-family:var(--hand);font-size:28px;color:var(--red);line-height:1}
+.step h3{font-family:var(--serif);font-size:23px;margin:8px 0 8px}
+.step p{margin:0;font-size:14.5px;line-height:1.6;color:#353026}
+
+/* CONTACT */
+.contact{background:var(--red);color:#fff;text-align:center;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.contact h2{font-family:var(--serif);font-size:clamp(40px,7vw,88px);line-height:.92;margin:0 0 18px;text-transform:uppercase}
+.contact h2 em{text-transform:none;color:var(--yellow)}
+.contact p{max-width:58ch;margin:0 auto;line-height:1.65;font-size:17px;color:#ffe9e5}
+.contact .btn{background:#fff;color:var(--ink);border-color:#fff;box-shadow:5px 5px 0 #16130f;margin-top:28px}
+.contact .btn:hover{background:var(--yellow)}
+.contact-info{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px;font-size:13px;font-weight:700}
+.contact-info span{border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:7px 14px}
+
+footer{background:var(--ink);color:#cfc7b4;padding:28px clamp(18px,4vw,44px);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;font-size:13.5px}
+footer .flogo{font-family:var(--serif);color:#fff;font-size:20px;font-weight:900}
+footer .flogo span{color:var(--red)}
+
+/* LIGHTBOX */
+dialog.lb{border:2px solid var(--ink);padding:0;max-width:min(1060px,94vw);background:var(--paper);box-shadow:10px 10px 0 var(--ink)}
+dialog.lb::backdrop{background:rgba(10,8,5,.78)}
+.lb-inner{display:grid;grid-template-columns:1.25fr .75fr;max-height:90vh}
+@media(max-width:760px){.lb-inner{grid-template-columns:1fr;overflow:auto}}
+.lb-media{background:#111;display:flex;align-items:center;justify-content:center;min-height:280px}
+.lb-media img{width:100%;height:100%;object-fit:contain;max-height:90vh}
+.lb-text{padding:26px}
+.lb-text h3{font-family:var(--serif);font-size:30px;line-height:1;margin:0 0 12px}
+.lb-text p{line-height:1.65;color:#353026}
+.lb-close{position:absolute;top:12px;right:12px;z-index:2;width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:var(--yellow);font-size:20px;font-weight:900;cursor:pointer}
+.note{background:#fff;border:2px dashed var(--ink);padding:16px 20px;font-size:14px;line-height:1.6;max-width:820px;margin:28px auto 0}
+.note code{background:var(--paper2);padding:1px 6px;border-radius:4px;font-weight:700}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#top">Kyle<span>.</span><small>Kyle Cabusas — Graphic Designer</small></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a>
+    <a class="cta" href="#contact">Start a project</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="kicker"><span class="dot" aria-hidden="true"></span> Graphic Designer · Lapu-Lapu City, Philippines <span class="pill">Posters · Streetwear · Branding</span></div>
+    <h1><span class="line1">I Create</span><span class="line2"><span class="word" id="rotator">posters</span><span aria-hidden="true">.</span></span></h1>
+    <div class="hero-grid">
+      <div>
+        <p class="lead">I’m <strong>Kyle Cabusas</strong> — a graphic designer who turns raw photos, bold type, and loud color into posters, apparel graphics, and brand campaigns people actually stop scrolling for. From a Sinulog jersey to a perfume ad to a film poster, every piece starts the same way: one strong idea, set big.</p>
+        <div class="hero-meta">
+          <a class="btn" href="#work">See the work</a>
+          <a class="btn alt" href="#contact">Work with me</a>
+        </div>
+      </div>
+      <aside class="name-card" aria-label="About Kyle Cabusas">
+        <h2>Kyle <em>Cabusas</em></h2>
+        <p>Designer behind streetwear graphics for <strong>Nothing Local Co.</strong> and campaign posters across fashion, fragrance, and film.</p>
+        <div class="name-rows">
+          <div><span>Based in</span><span>Mactan, Lapu-Lapu City</span></div>
+          <div><span>Focus</span><span>posters, apparel & branding</span></div>
+          <div><span>Style</span><span>bold type, real photos</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+    <span>Sinulog Jersey</span><span class="star">★</span><span>Nothing Local</span><span class="star">★</span><span>Perfume Campaign</span><span class="star">★</span><span>Movie Poster</span><span class="star">★</span><span>Skull Cap Mockup</span><span class="star">★</span><span>3D Abstract</span><span class="star">★</span><span>Simply Superior</span><span class="star">★</span>
+  </div></div>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="sec-head">
+      <h2>Selected<br/><em>work</em></h2>
+      <p>Eight pieces, eight different worlds — festival apparel, streetwear editorials, a perfume campaign, a movie poster, a product mockup, and pure form. Click any piece to view it larger with its story.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter work">
+      <button aria-pressed="true" data-filter="all">All work</button>
+      <button aria-pressed="false" data-filter="streetwear">Streetwear & apparel</button>
+      <button aria-pressed="false" data-filter="branding">Branding & product</button>
+      <button aria-pressed="false" data-filter="poster">Posters & editorial</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <!-- 1 SINULOG -->
+      <button class="card c1" data-cat="streetwear" data-title="Sinulog — Viva Pit Señor Jersey"
+        data-desc="I create full-print festival apparel graphics built to be seen from across the street — massive halftone type in electric yellow, splashes of neon pink, teal and purple, carnival masks and raised-hand symbols celebrating Viva Pit Señor. Designed front and back so the energy wraps around the whole garment."
+        data-tags="Apparel graphic · Full print · Festival">
+        <span class="frame wide f-sinulog"><span class="tag red">Apparel</span><span class="fallback"><b>Sinulog</b><span>Viva Pit Señor!</span></span><img src="images/1.jpg" alt="Sinulog Viva Pit Senyor festival jersey design with bold yellow halftone lettering on black with neon pink, teal and purple splashes" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>Sinulog — Viva Pit Señor Jersey</h3>
+        <p><strong>I create</strong> festival apparel that turns a jersey into a celebration — bold halftone lettering, neon paint splashes, and carnival icons laid out front and back so the whole garment shouts “Viva Pit Señor!”</p>
+        <span class="meta"><span>Apparel graphic</span><span>Full print</span><span>Sinulog festival</span></span></span>
+      </button>
+
+      <!-- 2 NOTHING LOCAL STORY -->
+      <button class="card c2" data-cat="streetwear poster" data-title="Nothing Local — Brand Story Poster"
+        data-desc="I create streetwear campaign posters that feel like a candid flash photo from a night out. Gritty, dark photography meets a quiet vertical serif masthead and a heartfelt brand manifesto — independence, quality, and starting from scratch — so the poster builds the brand, not just the tee."
+        data-tags="Campaign poster · Streetwear · Editorial">
+        <span class="frame tall f-dark"><span class="tag yellow">Streetwear</span><span class="fallback"><b>Nothing Local</b><span>Est. 2025</span></span><img src="images/2.jpg" alt="Nothing Local streetwear campaign poster with flash photography of two young men in black and white tees at night" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>Nothing Local — Brand Story Poster</h3>
+        <p><strong>I create</strong> campaign posters with a night-out flash aesthetic — raw photography, restrained serif type, and a brand manifesto that turns a clothing drop into a statement of intent.</p>
+        <span class="meta"><span>Campaign poster</span><span>Streetwear</span></span></span>
+      </button>
+
+      <!-- 3 PAT-PAT -->
+      <button class="card c3" data-cat="streetwear poster" data-title="PAT-PAT — Nothing Local Editorial"
+        data-desc="I create editorial layouts where the type is as loud as the photograph. Giant condensed serif letters — P-A-T P-A-T — cut through a black-and-white portrait, overlapping the model like a zine cover, while the brand story anchors the bottom. The result reads like fashion magazine meets underground flyer."
+        data-tags="Editorial · Typography · B&W">
+        <span class="frame tall f-bw"><span class="tag">Editorial</span><span class="fallback"><b>PAT-PAT</b><span>Nothing Local</span></span><img src="images/3.jpg" alt="PAT-PAT editorial poster with giant white serif letters over black and white photography of a model in sunglasses" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>PAT-PAT — Nothing Local Editorial</h3>
+        <p><strong>I create</strong> editorial posters where oversized serif type becomes part of the picture — giant letters slicing through black-and-white photography to make streetwear feel like a magazine cover.</p>
+        <span class="meta"><span>Editorial layout</span><span>Typography-led</span></span></span>
+      </button>
+
+      <!-- 4 PERFUME -->
+      <button class="card c4" data-cat="branding poster" data-title="BRAND® — Perfume Campaign"
+        data-desc="I create luxury product posters that sell a feeling before they sell a scent. A sculptural pink bottle on a curved podium, elegant serif masthead type, and fragrance notes — crisp bergamot, pink pepper, white tea, soft musk, amber and creamy sandalwood — set like poetry around the product. Elegance in every curve."
+        data-tags="Product campaign · Beauty · Branding">
+        <span class="frame tall f-perfume"><span class="tag">Branding</span><span class="fallback"><b>BRAND®</b><span>Perfume campaign</span></span><img src="images/4.jpg" alt="Pink perfume advertising poster with a round glass bottle on a pink podium and elegant red serif BRAND lettering" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>BRAND® — Perfume Campaign</h3>
+        <p><strong>I create</strong> beauty and fragrance campaigns where soft curves, blush-pink light, and refined serif type make the bottle feel like an object of desire — “elegance in every curve.”</p>
+        <span class="meta"><span>Product campaign</span><span>Beauty branding</span></span></span>
+      </button>
+
+      <!-- 5 HOLLOW ECHO -->
+      <button class="card c5" data-cat="poster" data-title="The Hollow Echo — Movie Poster"
+        data-desc="I create movie posters through photo manipulation — taking a straight photograph and rebuilding it into a cinematic key art. I deepen the shadows, make a single candle glow like a living flame, scatter polaroid memories, and lock it together with blood-red condensed type, cast billing, and a tagline-world of entities that hunt through peripheral vision."
+        data-tags="Film poster · Photo manipulation · Before/After">
+        <span class="frame wide f-film"><span class="tag red">Film poster</span><span class="fallback"><b>The Hollow Echo</b><span>Before / After</span></span><img src="images/5.jpg" alt="Before and after movie poster transformation for The Hollow Echo showing cinematic grading, candle glow and bold red title type" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>The Hollow Echo — Movie Poster</h3>
+        <p><strong>I create</strong> film key art from ordinary photographs — cinematic color grading, a candle flame that becomes the light source of the whole scene, and blood-red title type that haunts the edges of the frame.</p>
+        <span class="meta"><span>Movie poster</span><span>Photo manipulation</span><span>Before / After</span></span></span>
+      </button>
+
+      <!-- 6 SKULL CAP -->
+      <button class="card c6" data-cat="branding streetwear" data-title="Nothing Local — Skull Cap Mockup"
+        data-desc="I create product mockups that make an idea feel real before it exists. A camouflage skull cap floats against moody purple light with film grain and smoke-like gradients, paired with fine serif typography and an honest mockup disclaimer — presented like a premium streetwear drop, not a flat template."
+        data-tags="Product mockup · Streetwear · Presentation">
+        <span class="frame wide f-cap"><span class="tag yellow">Product</span><span class="fallback"><b>Skull Cap</b><span>Nothing Local</span></span><img src="images/6.jpg" alt="Nothing Local skull cap product mockup with camouflage pattern against dark purple smoky background" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>Nothing Local — Skull Cap Mockup</h3>
+        <p><strong>I create</strong> product mockups that sell the idea before production — moody purple atmosphere, tactile camo texture, and editorial typography framing the piece like a real drop.</p>
+        <span class="meta"><span>Product mockup</span><span>Presentation design</span></span></span>
+      </button>
+
+      <!-- 7 MUSTARD ABSTRACT -->
+      <button class="card c7" data-cat="poster branding" data-title="Mustard Columns — 3D Abstract Study"
+        data-desc="I create abstract compositions from a single color. Interlocking cylinders in layered mustard and amber tones cast soft shadows across the frame, exploring rhythm, overlap and light with no text at all beyond a small designer credit — proof that form alone can hold a wall."
+        data-tags="3D abstract · Form study · Monochrome">
+        <span class="frame tall f-mustard"><span class="tag">Abstract</span><span class="fallback"><b>Form Study</b><span>Designed by Kyle Cabusas</span></span><img src="images/7.jpg" alt="Abstract mustard yellow 3D composition of interlocking cylinders and curved geometric forms" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>Mustard Columns — 3D Abstract Study</h3>
+        <p><strong>I create</strong> abstract 3D studies in a single hue — interlocking cylinders, soft gradients, and quiet shadows that explore form and rhythm without needing a single word.</p>
+        <span class="meta"><span>3D abstract</span><span>Monochrome study</span></span></span>
+      </button>
+
+      <!-- 8 SIMPLY SUPERIOR -->
+      <button class="card c8" data-cat="streetwear poster" data-title="Nothing Local — Simply Superior Collage"
+        data-desc="I create collage posters with cut-out, sticker-book energy. A model in a crisp white Nothing Local tee is outlined in mustard yellow and dropped into a loud background of red shapes, hand-drawn stars, hearts and spirals — with the tagline “simply SUPERIOR” stamped like a badge. Playful on the surface, precise underneath."
+        data-tags="Collage poster · Streetwear · Campaign">
+        <span class="frame wide f-collage"><span class="tag red">Collage</span><span class="fallback"><b>Simply Superior.</b><span>Nothing Local</span></span><img src="images/8.jpg" alt="Nothing Local Simply Superior collage poster with model in white tee surrounded by red shapes, yellow stars, hearts and spirals" loading="lazy"/><span class="zoom">View piece ↗</span></span>
+        <span class="body"><h3>Nothing Local — Simply Superior Collage</h3>
+        <p><strong>I create</strong> collage campaigns full of cut-out energy — stars, spirals, hearts and bold red shapes colliding around the model, finished with a hand-stamped tagline: <em>simply superior.</em></p>
+        <span class="meta"><span>Collage poster</span><span>Streetwear campaign</span></span></span>
+      </button>
+
+    </div>
+    <div class="note" id="imgNote"><strong>One step to make the photos appear:</strong> put your 8 photos in a folder named <code>images</code> next to this file, named <code>1.jpg</code> to <code>8.jpg</code> in the order above (1 = Sinulog jersey … 8 = Simply Superior collage). The site is already wired to them — refresh and every piece appears in full.</div>
+  </section>
+
+  <div class="rule"></div>
+
+  <!-- ABOUT + SERVICES -->
+  <section class="about" id="about">
+    <div class="sec-head">
+      <h2>About<br/><em>the designer</em></h2>
+      <p>One designer, many lanes — festival apparel by day, perfume campaigns and film posters in between, streetwear editorials always.</p>
+    </div>
+    <div class="about-cols">
+      <div>
+        <p><strong>I’m Kyle Cabusas, a graphic designer from Lapu-Lapu City, Philippines.</strong> My work lives where photography meets typography: I take real images — a model's snapshot, a perfume bottle, a festival crowd — and rebuild them into posters and brand pieces with a point of view.</p>
+        <p>For <strong>Nothing Local Co.</strong> I design the campaign posters and product presentations that give a young streetwear label its voice — gritty flash editorials, oversized serif headlines, and collages that feel hand-made. Alongside that, I create full-print apparel graphics, beauty product campaigns, abstract 3D studies, and cinematic movie posters through photo manipulation.</p>
+        <p>Every project, whatever the subject, gets the same treatment: <strong>one strong idea, set big, and finished to print.</strong></p>
+      </div>
+      <div class="services" id="services">
+        <div class="service"><span class="n">a.</span><div><h3>Streetwear & apparel graphics</h3><p>Full-print jerseys and tees, campaign posters, lookbook-style editorials, and product mockups for clothing brands.</p></div></div>
+        <div class="service"><span class="n">b.</span><div><h3>Posters & campaign design</h3><p>Bold, type-led posters for fashion drops, events, films and product launches — designed to stop thumbs and turn heads.</p></div></div>
+        <div class="service"><span class="n">c.</span><div><h3>Branding & product campaigns</h3><p>Beauty, fragrance and lifestyle product visuals with elegant typography and considered color — from concept to final layout.</p></div></div>
+        <div class="service"><span class="n">d.</span><div><h3>Photo manipulation & mockups</h3><p>Before-and-after transformations, cinematic grading, and photorealistic product presentations that bring ideas to life early.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="sec-head">
+      <h2>How I<br/><em>create it</em></h2>
+      <p>A simple rhythm behind every piece above — from the first raw photo to the final print-ready file.</p>
+    </div>
+    <div class="process">
+      <div class="step"><div class="n">one</div><h3>Find the idea</h3><p>Every piece starts with a single hook — a festival shout, a fragrance note, a film's chill — before any pixels move.</p></div>
+      <div class="step"><div class="n">two</div><h3>Build the image</h3><p>Photography, collage, 3D forms or a full-print layout — composed big, with color and light doing heavy lifting.</p></div>
+      <div class="step"><div class="n">three</div><h3>Set the type</h3><p>Serif mastheads, condensed headlines, hand-scrawled tags — typography scaled until it becomes part of the picture.</p></div>
+      <div class="step"><div class="n">four</div><h3>Finish it</h3><p>Grain, glow, grading and print specs. The piece leaves ready for fabric, poster walls, screens — wherever it needs to live.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Let’s create<br/><em>your next piece</em></h2>
+    <p>Have a clothing label, a product, a film, or a festival coming up? Send me the idea — or even just the raw photo — and I’ll turn it into a poster, campaign, or brand piece worth keeping.</p>
+    <a class="btn" href="mailto:hello@example.com?subject=Design%20project%20for%20JDN%20-%20John%20Erod">Start a project ↗</a>
+    <div class="contact-info">
+      <span>Based in Mactan Proper, Lapu-Lapu City, Philippines 6015</span>
+      <span>cabusaskyle@gmail.com · +639544735661</span>
+      <span>Posters · Apparel · Branding · Mockups</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="flogo">Kyle<span>.</span> <span style="font-family:var(--sans);font-size:13px;font-weight:600;color:#cfc7b4">— Kyle Cabusas, Graphic Designer</span></span>
+  <span>© <span id="year"></span> Kyle Cabusas · All artwork shown is original client & personal work.</span>
+  <a href="#top" style="color:#fff;font-weight:700">Back to top ↑</a>
+</footer>
+
+<!-- LIGHTBOX -->
+<dialog class="lb" id="lightbox" aria-labelledby="lbTitle">
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <div class="lb-inner">
+    <div class="lb-media"><img id="lbImg" src="" alt=""/></div>
+    <div class="lb-text">
+      <div class="meta" style="margin:0 0 14px"><span id="lbTags"></span></div>
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+      <a class="btn" href="#contact" id="lbCta" style="margin-top:10px">I want something like this</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+// Rotating hero word
+(function(){
+  var words=["posters","streetwear","brands","jerseys","film art","campaigns"];
+  var el=document.getElementById('rotator'), i=0;
+  if(!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(function(){ i=(i+1)%words.length; el.textContent=words[i]; }, 2200);
+})();
+
+// Duplicate marquee for seamless loop
+(function(){
+  var t=document.getElementById('marqueeTrack');
+  if(t) t.innerHTML += t.innerHTML;
+})();
+
+// Filters
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  var cards=document.querySelectorAll('.card');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      var f=b.getAttribute('data-filter');
+      cards.forEach(function(c){
+        var show = f==='all' || (c.getAttribute('data-cat')||'').split(' ').indexOf(f)>-1;
+        c.hidden=!show;
+      });
+    });
+  });
+})();
+
+// Lightbox
+(function(){
+  var dlg=document.getElementById('lightbox'), img=document.getElementById('lbImg'),
+      title=document.getElementById('lbTitle'), desc=document.getElementById('lbDesc'),
+      tags=document.getElementById('lbTags');
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('click', function(){
+      var im=card.querySelector('img'), src=im?im.getAttribute('src'):'';
+      img.src=src||''; img.alt=im?im.alt:title.textContent;
+      title.textContent=card.getAttribute('data-title')||'';
+      desc.textContent=card.getAttribute('data-desc')||'';
+      tags.textContent=card.getAttribute('data-tags')||'';
+      if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', function(){ dlg.close(); });
+  document.getElementById('lbCta').addEventListener('click', function(){ dlg.close(); });
+  dlg.addEventListener('click', function(e){ if(e.target===dlg) dlg.close(); });
+})();
+
+// Hide the images-folder note once all photos load
+(function(){
+  var imgs=document.querySelectorAll('.card img'), ok=0;
+  imgs.forEach(function(im){
+    function check(){ if(im.complete && im.naturalWidth>0){ ok++; if(ok===imgs.length){ var n=document.getElementById('imgNote'); if(n) n.style.display='none'; } } }
+    im.addEventListener('load',check); check();
+  });
+})();
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
